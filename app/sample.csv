@@ -1,0 +1,11 @@
+id,name,age,department,salary,start_date
+1,Alice,29,Engineering,82000,2021-05-10
+2,Bob,34,Sales,54000,2019-03-15
+3,Charlie,41,Marketing,73000,2018-11-30
+4,David,25,Engineering,61000,2022-01-18
+5,Eva,31,HR,58000,2020-06-05
+6,Frank,37,Finance,92000,2017-09-22
+7,Grace,28,Engineering,76000,2021-10-12
+8,Hannah,45,Management,120000,2015-08-01
+9,Ian,39,Sales,69000,2019-12-09
+10,Judy,33,Marketing,71000,2020-04-27
